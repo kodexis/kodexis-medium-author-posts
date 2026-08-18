@@ -1,0 +1,158 @@
+# Kodexis Medium Author Posts API
+
+Developer API for Medium-related data and content processing.
+
+**Kodexis:** https://kodexis.com/
+
+---
+
+## API
+
+**Author Posts**
+
+Repository:
+
+`kodexis-medium-author-posts-api`
+
+---
+
+## Endpoint
+
+Example:
+
+```
+GET /medium/author-posts
+```
+
+Base API:
+
+```
+https://api.kodexis.com
+```
+
+---
+
+## Example Request
+
+### cURL
+
+```bash
+curl "https://api.kodexis.com/medium/author-posts"
+```
+
+---
+
+## Python
+
+```python
+import requests
+
+url = "https://api.kodexis.com/medium/author-posts"
+
+response = requests.get(url)
+
+response.raise_for_status()
+
+data = response.json()
+
+print(data)
+```
+
+---
+
+## Example Response
+
+```json
+{
+  "success": true,
+  "data": []
+}
+```
+
+The exact response structure depends on the implemented API version.
+
+---
+
+## Authentication
+
+Kodexis APIs may require an API key.
+
+Example:
+
+```bash
+curl "https://api.kodexis.com/medium/author-posts" \
+  -H "X-API-Key: YOUR_API_KEY"
+```
+
+Do not publish API keys, cookies, proxy credentials, or other secrets.
+
+---
+
+## Use Cases
+
+This API can be used for:
+
+- Data collection
+- Research
+- Content analysis
+- Automation
+- Developer applications
+- Data extraction
+- Monitoring
+- Internal tools
+- Content discovery
+
+---
+
+## Documentation
+
+Full Kodexis API documentation:
+
+https://kodexis.com/
+
+---
+
+## Example Files
+
+This repository contains:
+
+```
+README.md
+example.py
+requirements.txt
+.gitignore
+LICENSE
+```
+
+---
+
+## Installation
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Status
+
+This repository documents the **Author Posts** API capability.
+
+Endpoint implementation and availability may vary by Kodexis API version.
+
+---
+
+## About Kodexis
+
+Kodexis provides developer-focused APIs through simple REST interfaces.
+
+Website:
+
+https://kodexis.com/
+
+---
+
+## License
+
+See LICENSE for repository terms.
+
